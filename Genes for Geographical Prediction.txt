@@ -1,0 +1,3062 @@
+Genes for geographical prediction of Salmonella enterica in poultry manure from the United States
+group 5515
+group 4746
+tfaE_3
+group 11275
+group 11271
+group 11273
+yhhS_1
+group 11263
+group 916
+group 11268
+group 11265
+group 11258
+narZ
+group 11267
+group 11272
+group 11257
+group 11277
+group 11266
+group 11274
+group 11262
+ogt
+group 11264
+group 2576
+group 1484
+virF
+group 11276
+group 11636
+group 5908
+group 2650
+group 1918
+intS_1
+group 883
+group 1408
+group 10790
+tcyP_2
+group 11670
+group 4537
+group 3855
+group 10728
+yjjJ
+group 4775
+group 10777
+group 4467
+group 4463
+group 315
+group 2427
+algC_1
+group 10721
+group 9045
+lexA_1
+group 2808
+kilR
+group 10758
+group 11671
+group 6389
+group 145
+group 1975
+group 927
+group 4747
+group 1997
+group 10759
+group 833
+group 13100
+group 10757
+group 9044
+group 10733
+group 1352
+group 10784
+group 10755
+group 2896
+yddE_2
+hcpA
+group 3084
+ybcO
+torI
+group 11669
+group 4704
+group 5475
+group 10775
+group 9051
+group 4534
+group 37
+group 5925
+group 10791
+dnaB_1
+ydaG
+slrP_2
+group 9049
+group 1789
+group 10774
+group 10744
+group 4062
+group 4701
+group 10749
+group 4702
+group 1146
+group 9052
+sopA
+group 10752
+lldR_4
+group 10736
+group 81
+caf1M_2
+group 4466
+group 4705
+group 9854
+group 10735
+garD
+group 4323
+group 6827
+group 4535
+group 5052
+group 8373
+iolS
+pgrR_2
+group 9048
+group 10795
+group 3651
+group 1984
+group 4707
+group 10762
+ydfB
+group 4714
+group 7420
+yfdG_2
+group 9046
+lldP_2
+group 10750
+group 9047
+group 5577
+group 10760
+group 3781
+group 7597
+lpp1_1
+group 10741
+group 2950
+group 1251
+group 10776
+group 10068
+group 10729
+group 95
+group 5906
+group 10773
+group 171
+group 7422
+group 10772
+group 2904
+group 2348
+group 11270
+group 2239
+group 1798
+symE
+group 4468
+dnaJ_2
+group 4092
+group 751
+rsxC_1
+group 5926
+agp_2
+sefA
+group 11278
+dinI_3
+group 9050
+group 1805
+group 2380
+group 10727
+group 10765
+group 10811
+group 10754
+group 985
+group 1747
+yafV_2
+group 9054
+group 14482
+group 4263
+lsrC
+group 1168
+group 10730
+group 1885
+group 1657
+group 4629
+group 570
+group 10770
+group 8112
+group 5771
+group 1710
+group 4149
+group 7545
+group 219
+group 5576
+group 10799
+group 5778
+group 338
+group 2876
+group 6879
+group 4047
+group 7884
+group 10738
+group 2543
+rfaF
+group 7708
+group 10766
+group 263
+group 374
+group 9230
+group 9056
+group 7168
+group 6977
+group 630
+bcsE
+yjgH
+pal_2
+group 2492
+ccmB
+group 7701
+group 4533
+group 2322
+group 6487
+group 15694
+group 1406
+prfB_2
+group 9053
+group 1306
+group 1775
+group 2587
+group 8392
+group 1114
+group 4460
+group 3739
+group 10763
+group 517
+dnaB_2
+group 10743
+group 1978
+group 4749
+group 1305
+group 10748
+group 4240
+group 2364
+group 8390
+group 68
+group 3982
+group 15433
+group 5522
+group 270
+group 216
+group 2940
+afaD
+group 10732
+group 2613
+dsbA_1
+group 787
+group 967
+group 15292
+group 1945
+group 650
+intS_2
+yehA
+group 5488
+group 573
+group 1930
+group 2482
+group 8403
+group 5049
+group 14
+rhsA
+group 3870
+rfbE
+group 7251
+group 4654
+group 10769
+group 8326
+group 1784
+dmsB_1
+dinG_2
+group 9070
+proA
+yqjH
+group 976
+rfaY
+tuf1_2
+group 9231
+group 8463
+group 4655
+group 2572
+group 1041
+group 3862
+group 1142
+group 5927
+group 2323
+group 887
+hns_1
+ccmF_2
+rop
+group 4555
+group 6467
+iolI
+group 631
+group 3829
+insK
+group 4417
+group 623
+group 426
+group 4478
+rcsB_4
+group 4703
+group 1091
+group 8319
+group 4382
+oadA_2
+group 13097
+group 525
+group 5356
+group 596
+group 2811
+sorC
+group 776
+group 7868
+group 4313
+rlpA
+macB
+group 4556
+proA_1
+group 4536
+group 6347
+group 961
+group 8397
+group 1781
+group 6035
+group 10659
+gmhA_1
+group 690
+group 10664
+fliC
+group 7537
+group 4558
+group 4378
+group 7869
+xylE_2
+group 1932
+group 6241
+group 1328
+group 5390
+moaA_1
+group 571
+group 2534
+group 518
+group 5574
+group 1028
+group 7881
+group 1883
+group 11833
+group 11261
+group 3790
+group 4464
+group 5395
+ydjE_2
+ydjH_2
+traJ
+group 6881
+group 1029
+group 126
+group 271
+dgoK1
+group 5392
+group 11849
+group 11750
+group 5163
+group 10648
+ydiM
+group 7871
+group 1241
+group 687
+group 1456
+group 16212
+alkA
+group 5447
+group 5575
+group 1407
+tuf1_1
+group 6509
+group 7870
+group 4213
+group 11675
+group 922
+group 4631
+group 11697
+group 4262
+group 11719
+group 1057
+group 1302
+group 2614
+group 2793
+yjiE_2
+group 3455
+group 7706
+group 10800
+hin
+group 10734
+group 11822
+group 11698
+group 3678
+group 5279
+group 8395
+group 2326
+group 8380
+group 1482
+group 4630
+group 4699
+yopJ_2
+group 1950
+group 5711
+group 5545
+group 15956
+group 2888
+coaBC_2
+gabR_2
+group 10737
+oadA
+group 4999
+group 2086
+group 4237
+group 513
+group 2522
+group 1618
+group 8291
+group 9043
+group 7836
+group 2031
+gatY
+yqjZ_1
+group 1989
+group 576
+group 447
+gcvA_1
+symE_1
+group 1448
+group 1761
+group 3454
+group 4424
+group 5391
+ydjE_1
+group 1938
+group 3978
+group 8393
+group 4982
+group 4471
+group 5461
+group 2325
+group 945
+yfeZ
+group 97
+group 4288
+yiaW
+iolC_1
+group 3969
+group 8296
+intA_3
+rrrD_2
+group 11693
+group 1824
+group 3930
+group 3743
+gpFI
+yfdH_1
+tqsA
+group 173
+group 9761
+yceI_2
+group 5000
+group 5014
+group 11709
+vapB
+higB
+group 8100
+mkaB
+esiB_2
+group 2520
+group 1206
+thiF
+group 3321
+group 452
+group 3320
+group 8404
+group 4470
+group 10761
+group 4640
+group 3984
+group 7609
+group 6538
+group 1440
+group 6882
+group 10781
+group 7432
+yibH
+group 4469
+group 9669
+group 2908
+mtlA_1
+group 4206
+group 7644
+group 4694
+group 7700
+group 5705
+group 2519
+group 1947
+group 11713
+group 1878
+sorB_1
+fumD_2
+group 3416
+bcsC
+group 11714
+group 4046
+group 970
+group 2504
+group 4472
+ccmH
+dgcE_1
+group 5524
+group 4557
+group 4706
+slrP_1
+group 2200
+group 4697
+group 4554
+noc_1
+dgoD_1
+group 9055
+group 1502
+group 249
+group 1307
+group 11739
+group 13819
+group 1510
+group 646
+group 10726
+group 1042
+ybgD
+group 8396
+group 8388
+group 11260
+group 11691
+group 10661
+group 1380
+group 6942
+yfjZ
+hexR_1
+group 1643
+group 11810
+group 38
+group 1386
+group 8202
+group 7763
+group 6323
+group 8320
+pemK
+group 8196
+group 10819
+group 1224
+group 7487
+group 4626
+group 4751
+group 3843
+group 2349
+clpV1
+intQ
+lpp
+csbX
+umuC_1
+group 3495
+group 4695
+group 4056
+group 3456
+group 8401
+group 1321
+group 4184
+group 2327
+group 1180
+group 10792
+group 8389
+group 11804
+group 6280
+group 3457
+group 1740
+group 2379
+group 1416
+group 1871
+group 11705
+group 11722
+group 2673
+group 2324
+group 3858
+group 2794
+group 27
+group 1792
+group 4135
+group 4474
+group 8394
+higA
+group 7873
+iolG_2
+group 1252
+group 1795
+group 4320
+fadK
+group 11680
+group 3977
+group 10641
+group 1928
+group 6501
+yidZ_2
+group 1512
+dgoA
+group 1981
+group 1378
+group 9760
+rfaB
+group 15452
+group 149
+group 5228
+group 1537
+group 4127
+group 4596
+group 8402
+group 6365
+group 4778
+ydiB
+group 6849
+group 348
+group 11848
+group 1996
+group 4052
+group 4532
+group 2376
+group 4418
+group 2518
+group 757
+yehB
+group 783
+group 11858
+group 7872
+group 2681
+pipB2
+group 366
+group 5523
+hcp1_2
+group 956
+group 4302
+group 2589
+group 2785
+group 7731
+group 6845
+group 11826
+group 6325
+group 1548
+group 144
+group 8236
+gatZ
+group 1232
+group 485
+group 2372
+group 9711
+group 1124
+yadV_3
+ymdB_2
+group 6359
+group 1850
+group 10783
+group 773
+rpsT
+group 11678
+group 4473
+group 999
+pdeL
+fsr
+group 10768
+group 11715
+lpfA_2
+group 11673
+group 1002
+group 8379
+group 1756
+group 4351
+group 11762
+group 813
+group 541
+xerC_2
+xerD_1
+group 175
+group 3817
+glyA_2
+group 4274
+group 2308
+group 7240
+rtcA
+group 6377
+group 1014
+group 4315
+group 6436
+group 10646
+lutR
+arsC
+yehC
+group 4196
+group 2783
+group 577
+group 5260
+group 2780
+group 2123
+hin_2
+oadG_3
+group 11744
+ascD
+group 2137
+yfdG
+group 2652
+azoR1
+group 10152
+group 2328
+group 7749
+group 2076
+group 406
+group 4189
+group 6293
+group 11679
+group 310
+yehD
+group 6324
+rrrD
+group 7723
+group 11792
+cfaE
+group 1016
+cbrB
+smc
+ccmH_1
+deoD_2
+group 5747
+group 252
+yraJ
+ycaC_3
+group 991
+group 2087
+hsdM
+group 644
+group 3869
+group 11695
+ecpR_2
+group 10764
+group 2453
+group 6656
+bamA
+group 2582
+mutM
+group 2661
+group 8400
+group 11721
+group 10767
+group 10655
+ydjJ
+group 5698
+group 11672
+prmC_2
+group 11694
+group 6839
+group 2996
+group 15428
+group 1782
+group 5696
+group 4023
+group 6468
+group 1973
+rpe_1
+group 4444
+group 1397
+group 8554
+group 5716
+group 66
+group 2594
+group 3943
+group 3509
+group 2082
+group 1242
+traA
+tfaE_1
+yagU
+group 4084
+group 10654
+group 1814
+group 2517
+group 1367
+group 336
+group 8398
+group 11816
+group 11677
+symE_2
+group 239
+group 381
+group 135
+group 7877
+group 2784
+group 9367
+group 360
+group 8214
+group 9759
+group 6570
+group 7915
+group 4137
+group 1617
+group 3776
+group 11780
+oadB_2
+group 2662
+group 647
+ssb_1
+yafY
+group 7909
+group 5746
+group 5160
+group 818
+group 3766
+rrrD_1
+mggB
+group 16
+group 2865
+ybiV_2
+group 774
+group 4974
+group 10585
+group 5278
+bauC
+menH_1
+yliI
+group 1364
+group 11823
+group 4259
+slmA_2
+ccmC
+group 11834
+group 6919
+group 567
+group 992
+group 4271
+group 11674
+group 9008
+group 6447
+group 1730
+group 3944
+caf1A_2
+xylE_1
+gltF_1
+group 676
+imm_2
+group 3974
+group 8391
+group 11688
+group 10802
+group 11786
+group 1904
+group 712
+ccdB_1
+group 6486
+pir
+group 2834
+group 9699
+group 1776
+group 6648
+group 269
+elmGT
+ail_4
+group 8385
+group 11707
+group 1104
+group 3513
+group 2513
+group 4609
+group 10653
+group 4129
+group 1849
+yggF
+group 11712
+group 5543
+group 1432
+group 2374
+ddrA_3
+group 2807
+group 4653
+group 4625
+group 7072
+group 9718
+yesR
+fhuA_2
+group 6474
+group 5519
+yfcR_1
+group 7721
+group 11824
+ccmE
+group 9892
+group 6680
+group 4043
+yihP_2
+ccmD
+group 4222
+group 11731
+group 2201
+idnT
+neo_1
+group 1991
+group 8204
+group 4981
+group 2910
+group 653
+group 1741
+group 11756
+group 5572
+group 1998
+gltF_2
+papD
+group 3740
+group 2824
+group 10663
+ahpD_1
+group 938
+group 3459
+malI
+rfbJ
+group 3565
+group 11716
+group 6341
+group 7486
+group 8255
+group 2268
+group 9486
+group 10592
+group 1815
+group 6844
+group 1919
+group 7634
+group 11723
+group 2646
+group 2948
+fixB_1
+group 611
+yfcJ_1
+group 255
+adhE_5
+group 527
+group 3073
+group 4432
+group 3657
+group 1925
+elfG
+group 5190
+ydjG
+group 3218
+group 3842
+group 689
+group 11692
+group 4429
+lpfD_2
+group 2238
+group 5485
+group 11724
+group 10599
+dppA
+group 2612
+sadA_2
+group 8399
+group 6327
+agaC_1
+group 6454
+group 6691
+group 7738
+smc_2
+group 4734
+group 1813
+ydjF_1
+group 10590
+group 10660
+group 2801
+group 191
+spvB
+group 8292
+group 5693
+group 7639
+group 427
+group 10598
+group 763
+group 5002
+group 4483
+group 5648
+ypjF
+group 1309
+group 1225
+group 11852
+group 5465
+group 600
+group 8099
+group 4693
+lsrA
+mrpA
+group 1425
+aroD
+group 1921
+group 1175
+group 1521
+ygbF
+recG
+group 7565
+group 7125
+group 7753
+group 4717
+group 5038
+group 10656
+group 3936
+steC
+rfbG
+group 510
+group 3762
+group 11768
+chuR_2
+group 11703
+group 2929
+group 7718
+group 969
+dgcE_2
+ileS
+group 874
+group 3808
+lpp_1
+group 1870
+group 7867
+dctD_2
+group 1774
+group 3744
+group 4804
+group 2533
+group 9784
+group 1842
+group 128
+group 3957
+group 3521
+group 9502
+group 1171
+group 2620
+group 925
+group 9724
+group 3973
+group 2094
+group 8211
+group 11700
+group 5535
+group 5281
+group 8209
+group 6435
+group 11681
+yafQ
+group 4465
+ccmF_1
+group 11825
+group 1922
+group 7104
+group 4300
+group 6655
+group 1508
+group 8012
+group 5568
+wbnK
+group 11314
+group 7455
+group 6445
+group 8208
+group 3888
+yibA
+tsr_1
+group 3971
+leuO_1
+addA
+bcsB
+group 3785
+group 7746
+group 15366
+group 5397
+group 11297
+group 4587
+group 5269
+group 3279
+gudP_3
+group 6270
+group 4623
+tfaE_2
+finO
+group 3408
+dnaC_1
+dinJ
+group 7733
+apxIB
+ydjI
+group 2347
+dapH
+group 3836
+group 6958
+group 1334
+group 2897
+group 11701
+group 125
+hemW_2
+group 3968
+group 7744
+parA
+group 9042
+group 6971
+group 1413
+group 11851
+group 11259
+group 6684
+oadB_1
+group 11373
+group 90
+casC
+group 4099
+group 10588
+group 2705
+group 3951
+group 3222
+group 4312
+umuC
+group 6033
+group 9727
+group 2099
+spvC
+group 6448
+group 3703
+group 6453
+group 4001
+group 2714
+group 2130
+yfcP_2
+nucS
+group 3900
+group 8242
+group 3158
+rfbB
+group 1955
+group 10647
+group 9716
+group 3751
+dadA_1
+group 1337
+group 10650
+group 6446
+group 2823
+rfbV
+htrE
+group 5255
+vsdE
+group 728
+group 7131
+mkaC
+group 7736
+dgaR_1
+group 2907
+zapE
+group 12602
+group 5031
+group 964
+spnQ
+group 2121
+group 1474
+yadC
+group 1017
+group 7735
+group 11687
+group 1894
+group 5588
+group 8230
+group 6658
+group 4685
+higA_1
+group 10818
+crp_1
+group 5589
+group 1327
+group 329
+group 2558
+group 7430
+group 6832
+group 1291
+oatA
+group 11686
+group 3480
+group 1415
+group 4026
+group 5463
+group 4119
+group 7128
+group 7743
+group 2560
+dgoT
+group 3889
+group 2798
+group 11702
+group 7406
+group 4559
+group 4273
+group 11859
+group 11706
+group 1550
+yjcS
+group 1949
+yadL
+group 2805
+group 1901
+group 674
+group 422
+IMPDH
+group 2432
+group 10593
+group 5765
+group 6665
+group 3708
+group 6439
+cfaB
+group 7607
+group 6459
+group 6508
+group 378
+group 8283
+group 2672
+alsE
+group 3898
+group 6762
+yfcQ_2
+group 1117
+group 3835
+group 4270
+group 11704
+group 483
+group 2868
+group 6475
+group 4427
+group 6334
+group 6484
+group 2210
+group 6978
+group 2930
+group 7592
+lldD_2
+perR
+group 1379
+group 3081
+group 3856
+group 10584
+cobC_1
+group 7745
+dsbA_2
+group 7725
+group 7576
+group 6587
+umuD_1
+group 14255
+wbnJ
+group 6843
+group 7730
+group 7622
+group 4019
+iolG_3
+faeE
+group 1734
+group 5008
+group 534
+group 9728
+iolB
+group 7538
+group 273
+group 4022
+group 6326
+group 3772
+group 325
+group 795
+group 1980
+group 4244
+group 2690
+group 771
+group 2938
+rfbC
+group 1645
+group 3752
+rhmR_1
+group 3069
+group 540
+group 7741
+group 1829
+group 3886
+yhdJ_1
+sutR_2
+group 2778
+aptB_2
+group 5510
+group 2931
+group 6455
+group 2647
+group 8007
+coaBC
+group 1843
+group 7698
+group 7717
+group 7400
+group 5051
+group 504
+group 5362
+group 2666
+gatA
+rusA_2
+group 3924
+group 648
+group 16494
+group 1123
+group 7558
+group 2557
+dnaC_2
+frwD
+dnaT_2
+group 2943
+group 4420
+group 4448
+coaA_1
+group 3769
+ushA
+group 9715
+symE_4
+group 6628
+group 7752
+group 7130
+group 7401
+group 7167
+group 6259
+umuD_2
+group 8244
+group 1100
+group 353
+pcoE
+group 6322
+group 3860
+group 7568
+group 2645
+group 5010
+yraI
+group 11774
+group 3440
+group 3559
+group 786
+group 2577
+group 1881
+group 929
+group 7083
+group 4185
+group 4
+yhgF
+group 2806
+group 6964
+group 3832
+group 1385
+group 10587
+yedK
+group 5257
+pnuC_2
+group 2724
+tfaE
+ccdA_2
+ygbT
+ydiN
+group 2732
+group 4069
+group 7677
+group 302
+ptsH_1
+lsrK
+group 10812
+dgoD_2
+group 4020
+dam_1
+tetC_1
+manC1_2
+group 1917
+group 3677
+group 11853
+assT_3
+group 9733
+group 3864
+group 4716
+group 9729
+group 11682
+group 2796
+yadM
+group 3824
+bssD
+group 3040
+group 7513
+pglA
+smfA
+group 6862
+group 309
+group 6267
+group 3980
+group 1696
+group 298
+group 3802
+group 1349
+group 10597
+group 7676
+group 5764
+malY
+group 2528
+papC_2
+group 2911
+group 9452
+group 8228
+sopD2
+umuC_2
+group 3115
+lpfE
+group 8267
+group 4540
+group 11829
+group 7090
+nupG
+group 1982
+higA-2
+group 7250
+sspH1
+group 845
+group 1848
+group 6460
+rpiR
+group 1216
+group 2227
+group 72
+fimD_4
+ytbE_2
+group 10649
+group 6464
+group 2660
+group 1419
+group 4976
+group 1333
+group 9712
+group 11720
+group 7751
+group 7238
+group 7594
+group 2054
+group 4430
+group 1954
+group 7740
+hcp1_3
+group 3912
+norR_2
+group 7747
+group 1846
+htpG_2
+group 8232
+group 1656
+bspRIM
+group 2725
+group 7727
+lpfA
+group 1988
+traM
+group 522
+group 3918
+group 6442
+group 1116
+group 3443
+group 1967
+group 365
+group 856
+group 6321
+group 6452
+ssb_2
+group 5166
+rfbD
+yfdH
+group 894
+group 7658
+group 6272
+group 3465
+group 7082
+yafP
+higB-2
+group 1946
+allC
+group 6465
+vgrG1_1
+group 7205
+group 3767
+cynT
+vgrG1
+bcsG
+group 775
+group 5774
+group 4360
+sseL
+group 2788
+group 4304
+group 9726
+group 5256
+group 1895
+group 6333
+group 5566
+group 1372
+group 11699
+group 1544
+recG_1
+rhaS_2
+group 5033
+group 4696
+group 2872
+group 1373
+group 6444
+group 3442
+group 8243
+fba
+group 6282
+group 342
+group 1891
+group 598
+group 5890
+group 5117
+group 4562
+group 902
+yfdH_2
+relE2
+acr3
+lsrR
+group 2770
+group 7732
+group 8575
+noc
+group 10562
+group 4145
+group 2702
+group 222
+group 3067
+group 4027
+atsA
+alsK
+rfaC
+group 3768
+group 7258
+group 11696
+group 7729
+group 2591
+panS
+xapB
+ddrA_2
+group 4246
+group 11734
+group 10595
+yhjX
+group 10174
+fljB_2
+group 2607
+rpiB
+group 5110
+group 5910
+alsB
+cmtB
+group 5670
+caf1M
+group 2771
+group 3846
+rfbF
+group 1924
+glxR
+group 4684
+iolG_1
+ynfM_2
+group 7099
+group 8271
+group 7652
+group 176
+group 5284
+group 1240
+group 10601
+group 4425
+group 4622
+group 10600
+group 1122
+yfcS_1
+group 2745
+group 5474
+araH
+group 1819
+group 2223
+group 7133
+group 2526
+group 548
+sifA_1
+group 821
+group 6507
+group 11850
+group 5740
+group 5016
+group 5889
+gpt
+ccdB_2
+group 1375
+pgaB
+icd_1
+era_1
+group 6502
+group 410
+group 1953
+group 3899
+group 8281
+group 12876
+group 11798
+group 7136
+group 5261
+glmS_1
+trmH
+group 1454
+group 8322
+group 8289
+group 1875
+lst
+group 9378
+group 4275
+group 5434
+group 1013
+group 6462
+xerC_4
+group 3508
+group 4182
+group 3472
+group 9730
+group 7655
+mglA_1
+group 10185
+group 10596
+group 3983
+group 2142
+group 3890
+group 6472
+sodC1
+group 5748
+group 5978
+dam_2
+garK_3
+group 5567
+fumE
+ptxA
+group 4750
+group 9580
+group 4004
+group 684
+nanR_1
+group 4321
+group 2006
+group 602
+group 8011
+sgrR_4
+group 7580
+group 5427
+group 5709
+group 4278
+group 5555
+group 2437
+pliG
+group 5309
+group 7726
+group 9714
+group 6666
+group 1219
+group 8235
+hns_2
+group 1031
+group 572
+group 5258
+group 7695
+idnO_1
+group 803
+group 2632
+ompD
+thiS
+group 3008
+group 7009
+group 7724
+group 7750
+group 10125
+ybhA_2
+sglT
+group 1872
+benM_2
+group 3844
+group 7096
+group 4668
+group 5661
+group 4100
+sarA
+malX
+group 5371
+rtcB_2
+group 2795
+group 1481
+yihR
+alsC
+group 6437
+group 7739
+srlB_2
+group 6441
+group 4542
+group 11828
+fljB
+group 4610
+group 3848
+group 770
+group 9722
+group 8321
+group 6262
+group 1735
+group 10179
+gatC_3
+dgoT_1
+virB
+group 3981
+group 6941
+group 4061
+group 1081
+mshA_5
+dehH1
+group 11711
+group 2701
+group 1303
+lpfD
+group 108
+dgcJ
+group 6900
+group 6450
+allB
+repB
+group 7239
+glpK_1
+group 4299
+group 6560
+oadA_1
+group 7640
+yggP
+group 8215
+group 3765
+group 10190
+group 187
+group 691
+group 6260
+ydfJ_1
+group 3991
+group 2671
+group 958
+group 4058
+group 7566
+group 5155
+group 7674
+group 9717
+group 5644
+rfbM
+group 2554
+nimT
+group 5613
+group 1137
+ybbH
+group 1311
+group 2390
+group 4118
+group 2064
+group 6932
+group 2484
+asr
+rpsK
+group 6503
+ykgO
+group 1826
+group 7748
+group 523
+wcaJ_1
+yjmC
+group 7586
+group 484
+group 4147
+group 2007
+group 4776
+group 1458
+group 7247
+group 104
+yedA_1
+group 879
+group 286
+group 7716
+group 546
+group 4197
+group 3519
+dinI_4
+group 5270
+mcbR
+yjeO
+group 4613
+group 388
+treY
+citC_2
+lamB
+group 2531
+frlB_1
+group 3777
+group 227
+iolE
+group 6481
+group 5470
+group 4488
+yidA_2
+group 9719
+mltF_2
+fimA_3
+group 8003
+group 4604
+manC1_1
+group 6695
+group 6830
+intA_5
+cutC_2
+group 7742
+group 4421
+group 7093
+sifA_2
+group 7274
+group 6841
+group 3034
+group 4665
+uidA
+group 11838
+group 4627
+group 3976
+group 2715
+group 3110
+assT_2
+higB_1
+group 8288
+group 6491
+group 6252
+group 1626
+group 4096
+group 11846
+group 606
+group 1797
+group 2912
+group 4442
+group 742
+group 1322
+group 7249
+group 5247
+group 2553
+group 1281
+group 3775
+group 2813
+group 3511
+group 7087
+papC
+group 7013
+gldA_1
+group 2803
+chi2
+yjiK_3
+group 4290
+group 5586
+group 7577
+phnO
+tetA_2
+group 312
+group 10816
+group 3894
+group 10817
+group 2583
+group 7656
+group 9723
+group 3828
+gcl
+group 4286
+allE
+group 1620
+group 3656
+gudP_2
+group 7409
+group 7720
+group 10814
+group 3883
+allA
+group 1828
+group 10589
+aptA_2
+group 2279
+alr_2
+group 511
+uidC
+rtcB_3
+group 8867
+group 1377
+group 213
+group 3970
+group 3074
+group 3778
+rhmT
+dsbE
+sspH2
+group 6266
+group 1071
+group 5489
+group 10591
+yadN
+yadK
+group 6482
+group 2850
+group 2570
+group 238
+group 4132
+nfdA_2
+group 5037
+group 1780
+papB
+group 16498
+group 5736
+fryB
+lyx
+group 4101
+group 1923
+group 10135
+group 2080
+group 5398
+group 744
+group 6471
+yihP_1
+group 6353
+traY
+group 15187
+group 1935
+group 7106
+group 7124
+group 3847
+group 4329
+group 3088
+group 395
+group 5149
+sadA_1
+group 5708
+elfC_2
+group 7711
+group 9721
+group 1221
+lpfB_2
+group 9503
+group 2532
+group 4018
+group 6629
+group 7696
+group 11684
+group 3895
+group 2586
+group 8006
+group 7098
+decR_2
+group 5146
+group 6966
+group 3319
+group 599
+group 7126
+recD2
+thiH
+group 7429
+group 4657
+group 3310
+glxK
+group 3510
+mcl1
+ulaR_2
+group 4461
+group 838
+group 5585
+group 7062
+group 11487
+group 2809
+gatA_2
+btuB
+group 89
+group 779
+group 1326
+group 3942
+group 6449
+group 9385
+group 6667
+yhaJ_2
+group 5045
+group 243
+group 11710
+group 5
+fryA
+group 7100
+rhsC
+group 3141
+group 538
+group 3071
+group 428
+group 7664
+group 5777
+group 1475
+ybbW
+cysL
+group 1874
+group 4984
+ybhA_3
+manP
+group 6457
+group 6960
+esiB
+group 382
+group 5015
+yraJ_2
+group 4117
+allD
+group 2933
+group 2651
+group 7278
+group 7071
+group 6959
+leuC
+group 926
+yigG
+group 5569
+group 2386
+group 8541
+group 7169
+group 804
+group 7073
+group 442
+group 8542
+group 793
+group 7584
+pnbA
+group 1714
+group 2131
+group 2688
+group 6273
+group 3360
+sadB
+oadG_2
+cusS
+group 1085
+group 2663
+group 6483
+group 1736
+group 3831
+rhmD
+group 2869
+group 5254
+group 501
+group 6847
+group 1880
+group 1701
+group 9720
+group 5739
+group 6718
+group 2626
+group 1916
+group 5237
+group 170
+ygcB
+mshA_1
+group 1887
+group 4656
+gpt_1
+group 1394
+dsbB_2
+ompN_1
+group 4016
+nanE
+group 2205
+group 11855
+group 2664
+group 330
+group 6621
+group 2791
+mbeC_1
+group 9725
+group 9710
+mrr
+group 1335
+group 1012
+group 6276
+group 5285
+group 1310
+group 4078
+group 301
+group 4051
+group 7719
+dctM_1
+group 111
+wecA
+group 721
+group 11354
+group 2523
+group 6506
+group 15286
+group 2030
+group 10561
+rfbD_1
+group 2802
+group 6669
+group 6335
+group 7139
+group 6580
+leuD
+group 5115
+group 1392
+group 6283
+group 2573
+hxuB
+group 11690
+group 3072
+group 5161
+group 283
+group 5030
+group 4677
+group 2740
+yfcO
+group 2655
+group 7621
+group 5533
+group 3850
+group 9077
+faeG
+group 6962
+group 603
+group 1694
+lacC_1
+group 10188
+group 240
+yidA_1
+group 4250
+ygeA_1
+group 8268
+umuD
+group 6972
+group 7059
+nohA
+group 1644
+group 4287
+group 6998
+group 4030
+group 7091
+group 6277
+group 45
+group 3670
+group 1898
+group 8635
+etfB
+group 7174
+group 236
+group 959
+group 289
+group 6716
+topB_2
+group 3106
+group 995
+group 3779
+group 2719
+manZ_2
+group 2058
+group 373
+arcC2
+group 10173
+group 4681
+group 4098
+group 559
+pemI
+group 8275
+group 1888
+group 5483
+ygcB_1
+group 759
+group 6937
+group 10563
+group 1215
+group 1937
+fdrA
+group 6318
+group 8210
+group 7129
+glmM_1
+group 3686
+group 5165
+group 11835
+group 1304
+group 731
+group 2213
+group 10170
+group 658
+group 4501
+group 921
+dnaT_1
+group 3892
+group 7734
+group 6479
+group 123
+group 971
+group 2779
+group 9423
+alsT_2
+group 6698
+flgE
+group 2861
+group 1336
+group 4076
+group 6694
+ttuB_2
+group 6674
+group 91
+group 7659
+group 2730
+group 6965
+group 605
+group 746
+group 1551
+recE
+group 4131
+lsrF
+group 6682
+nanM
+group 4289
+group 3975
+group 4010
+treB
+group 6579
+rhaS_7
+group 1770
+pdhR_2
+group 7596
+group 7737
+group 1396
+group 2657
+dtnK
+group 2304
+group 4031
+group 1905
+group 3852
+group 2706
+group 6569
+group 2067
+group 5766
+group 5773
+group 595
+group 7408
+group 966
+fabG_2
+group 3077
+group 6685
+group 7714
+group 5116
+group 655
+group 4543
+symE_3
+group 6456
+imm_1
+group 5035
+group 1286
+group 4489
+casE
+group 356
+group 53
+group 6440
+group 2942
+group 8241
+pabC
+group 6434
+group 4014
+group 7171
+sorB
+group 6663
+group 2775
+fimG_2
+group 311
+group 10171
+lsrG
+group 5578
+group 993
+caf1A
+group 2727
+group 5579
+group 5580
+group 537
+group 2826
+group 7399
+group 2830
+group 2516
+group 344
+group 11717
+group 361
+group 7142
+group 5888
+cusR
+group 3839
+group 10745
+group 6554
+group 7245
+group 7694
+group 859
+group 7008
+group 7699
+gatB_1
+group 10602
+group 1549
+mutM_1
+hcaR_1
+group 6575
+btuD_6
+group 5280
+group 11844
+group 6478
+lsrE
+kdgM_1
+group 109
+intA_2
+group 6863
+group 375
+group 279
+group 7155
+group 865
+group 6899
+group 1889
+group 6936
+mch
+traR
+group 9422
+group 6901
+group 2822
+group 6842
+group 6470
+group 2758
+papC_1
+group 4116
+group 6968
+group 73
+mngR_1
+group 2653
+group 7070
+ybiI_2
+fljB_1
+group 2731
+yfeZ_2
+group 762
+gnu
+iolD
+group 1890
+group 5024
+crl
+group 5462
+group 4605
+group 4075
+yieH
+group 4151
+rmlA
+group 4445
+gntP
+group 10176
+group 937
+group 11830
+group 656
+group 6568
+ygeA_2
+group 4777
+group 11676
+group 5036
+group 4983
+group 1845
+group 2983
+group 8295
+suyB
+repA_1
+group 6269
+group 1098
+parE4
+group 10175
+group 6938
+group 8008
+group 1088
+group 2491
+group 3834
+ipdC
+hyi
+group 7156
+group 1507
+gntR_2
+fimC_1
+group 4077
+group 960
+group 3737
+group 760
+group 6458
+group 1376
+group 990
+group 2644
+sopE
+group 8286
+group 4449
+yfcP_1
+srlA_2
+group 1817
+group 3748
+rusA
+group 998
+group 8273
+group 3505
+fumB_1
+group 2108
+group 2592
+group 2619
+group 9490
+group 3771
+group 6657
+cynR
+group 5248
+group 6589
+group 31
+ccdA_1
+group 1021
+group 2065
+group 7273
+group 7172
+group 7076
+group 3078
+hsdS
+group 5565
+group 10747
+group 6846
+group 2436
+group 193
+ylcG
+gatB_3
+group 7431
+group 4015
+group 7246
+group 5707
+group 1948
+group 6566
+group 1902
+group 6510
+group 7134
+group 7936
+group 6034
+group 4493
+group 7017
+ybbY
+group 1926
+group 4298
+group 440
+group 3075
+klcA_2
+group 2214
+sadA
+hscC
+group 5558
+group 232
+group 10182
+idnD_1
+group 7107
+group 4676
+group 5021
+group 6692
+group 479
+group 6848
+group 3945
+group 6967
+group 2072
+group 4285
+group 430
+group 6690
+group 601
+group 3276
+group 4231
+group 4944
+group 629
+yfcR_2
+group 4698
+group 57
+hmrR_2
+group 941
+group 6275
+yopJ
+group 2588
+intA_1
+arsD
+group 7697
+group 4446
+group 1777
+thiL
+group 1939
+lsrB
+group 5646
+group 4428
+group 2566
+caiA_1
+group 5152
+levD
+dusC
+sptP
+dinB
+dnaG
+rfaG
+group 843
+rhmA
+group 5312
+group 5327
+allR
+allS_2
+rfaP
+fixA_1
+ydiF
+fixX_1
+pphB
+gsk
+mscS_2
+dsdX
+group 433
+ligB_1
+group 5164
+crl_1
+group 1727
+sipD
+group 1552
+group 307
+folK
+yjhH
+grxC
+group 2381
+group 1739
+rhaS_5
+lsrD
+group 5594
+mtlK
+group 5493
+group 14604
+relB
+group 3906
+dmlR_2
+relE_1
+amyA
+fliD
+group 3738
+group 3958
+group 1515
+group 528
+group 7018
+group 7275
+yhdN
+tagH
+yjiK_1
+group 1854
+group 2723
+group 357
+sseI
+group 535
+group 4447
+rep_1
+group 8285
+group 1049
+group 2551
+group 1755
+group 2867
+group 741
+group 12880
+group 4708
+group 8229
+group 199
+group 7657
+group 2800
+group 5433
+group 10751
+group 371
+rhsB
+group 10771
+group 1622
+group 7063
+ygiW_3
+group 4720
+group 5432
+group 10815
+group 2944
+group 6261
+group 2729
+group 2790
+group 5189
+group 5029
+group 4148
+group 4011
+group 7115
+group 2070
+group 7170
+group 1769
+xylE_3
+hsrA_2
+hlyE
+group 2792
+group 3985
+subB_2
+fimA_4
+group 4028
+subB_1
+group 6576
+fimG_1
+group 6686
+group 6693
+group 6710
+group 1899
+cotSA
+group 4260
+group 7061
+group 4715
+group 8274
+group 2401
+group 2567
+group 3770
+group 5612
+group 6969
+group 1404
+group 4282
+group 6860
+group 5710
+dadA_3
+group 2680
+group 3086
+group 3668
+group 5039
+group 5706
+group 7011
+group 7012
+group 7014
+group 8829
+group 4811
+group 5026
+group 6902
+group 6976
+intS
+group 400
+group 4564
+group 7015
+group 7016
+group 6917
+group 6950
+group 1477
+group 29
+group 4153
+group 4174
+group 4180
+group 5282
+group 566
+group 7077
+group 7078
+group 4529
+group 7085
+group 7113
+group 7175
+group 7286
+group 4462
+group 5499
+group 5918
+group 7722
+group 7728
+group 2575
+group 4569
+group 7075
+group 1821
+group 2569
+group 8270
+group 153
+group 3786
+group 533
+group 8277
+group 1077
+group 134
+group 4443
+mbeC_2
+group 8272
+group 8279
+group 2498
+group 2903
+group 4143
+group 4144
+group 4438
+group 5636
+group 6279
+group 6438
+group 6504
+group 7122
+group 7132
+group 1900
+group 2917
+group 3584
+group 1708
+group 4134
+group 4267
+group 7241
+group 7623
+group 1796
+clpP_2
+group 1468
+group 4516
+group 2766
+dnaB_3
+group 10127
+group 10130
+group 10133
+group 10150
+group 10151
+group 10169
+group 10180
+group 10181
+tsr_3
+group 10189
+xerC_3
+group 10219
+ybdM_2
+cysD_2
+group 10564
+group 10565
+group 1778
+lldD_4
+group 2936
+group 4664
+group 11831
+group 11836
+group 11837
+group 11839
+group 11840
+group 11841
+group 11842
+group 11843
+group 11845
+group 11856
+group 11857
+group 1915
+group 2769
+group 2935
+group 351
+group 3773
+group 3787
+srlE_2
+group 4074
+group 4090
+group 4582
+group 2068
+group 2069
+group 5587
+group 6476
+group 7086
+group 7088
+group 7089
+group 7092
+group 7094
+group 7097
+group 7101
+group 7102
+group 7103
+group 7137
+group 7140
+group 7141
+group 7143
+group 7144
+lexA_2
+group 7147
+group 7148
+group 7149
+group 7150
+group 7151
+group 7152
+group 7153
+group 7154
+group 7157
+group 7627
+group 7628
+group 9537
+group 1325
+group 2633
+group 328
+ymdB_3
+group 7095
+group 1230
+group 3080
+group 6918
+group 6926
+ptsG_2
+pgiA
+hxlB
+hxlA
+group 6935
+group 6939
+group 7423
+group 3979
+group 4029
+group 5044
+group 5444
+group 6956
+group 2455
+group 4146
+group 4183
+group 7703
+group 824
+klcA
+group 8294
+group 8760
+group 1808
+group 3039
+group 4186
+nohA_1
+group 7079
+group 7080
+clpX_1
+group 7105
+group 7159
+group 7162
+group 7163
+ydfK_1
+group 7165
+ydfK_2
+group 7279
+group 7280
+group 7285
+group 1032
+group 10651
+group 10657
+group 1400
+group 2722
+bla_1
+group 4017
+group 4175
+group 4187
+group 4700
+group 604
+group 7117
+group 7118
+group 7119
+group 7120
+group 7121
+group 7123
+group 7135
+group 7158
+group 7160
+group 7161
+group 7193
+group 7231
+merT
+merP
+merC
+merA
+group 7243
+group 7244
+repE
+group 7267
+group 7268
+group 7270
+group 7271
+group 7272
+group 7276
+tnpR_1
+group 1048
+group 11685
+group 11708
+group 11718
+group 11729
+group 11827
+bla_2
+group 6897
+yhcR
+group 7180
+group 7184
+group 7188
+folP_2
+group 7269
+group 7277
+group 7284
+lpfD_1
+group 7643
+dnaG_2
+group 6940
+mmgC
+group 4485
+rph
+group 2373
+bcsA
+group 2535
+group 4316
+rcbA
+group 1119
+group 4277
+group 3780
+cdaR_1
+group 4484
+group 1297
+group 1903
+group 6697
+group 7173
+group 3182
+group 7653
+group 5430
+group 3713
+group 6678
+oadB_3
+group 6659
+group 6573
+lldR_2
+group 2568
+group 835
+mshA_3
+group 8544
+ilvD_1
+group 4256
+group 6630
+group 4000
+rusA_1
+tehB
+group 5571
+group 1115
+group 4510
+tetR_1
+group 2231
+group 4136
+fadE_2
+group 4097
+lrp_1
+group 6859
+group 327
+hokC
+group 8761
+group 6443
+group 6574
+xapA
+group 6539
+dpaL
+group 2669
+group 2527
+group 7710
+group 4181
+group 2490
+group 6485
+group 9432
+rayT
+group 2264
+group 4248
+group 875
+arsA
+tabA_1
+group 6500
+glmM_3
+group 4492
+group 2464
+group 445
+group 2654
+group 1438
+group 4520
+group 155
+rhmR_2
+group 2521
+group 7595
+neo_2
+group 3079
+group 266
+group 3796
+yjhB_1
+atsB
+group 4249
+group 7918
+group 4167
+group 2555
+sauU_3
+group 33
+group 6473
+group 7651
+group 5151
+group 4195
+group 5159
+group 692
+papC_3
+rtcB_1
+group 2511
+gltS_2
+algC
+relE_2
+nlhH
+group 5046
+cdtB
+group 2580
+group 6896
+cusA
+lgoD
+ulaC_1
+group 7127
+yfcQ_1
+yjhC
+group 5669
+group 2781
+group 2219
+group 6963
+group 15460
+group 8970
+nudI
+vapC
+group 5431
+prsE_1
+group 3298
+etfA
+group 2189
+group 9388
+group 3868
+group 2728
+rsr
+yecS_2
+group 6677
+group 3269
+group 2670
+group 6511
+rihC
+group 5767
+group 7575
+group 544
+group 6898
+ttdA_1
+group 4486
+group 1995
+rpmJ
+yfcS_2
+group 1514
+ldrD
+ccmA
+group 747
+intA_4
+group 2691
+group 4006
+group 789
+group 1479
+group 359
+group 347
+uidB
+group 822
+group 5239
+group 6577
+group 8246
+group 1503
+group 6548
+tetC_2
+group 161
+group 788
+mdoD_2
+group 1762
+group 1444
